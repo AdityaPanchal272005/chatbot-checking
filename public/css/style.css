@@ -1,0 +1,104 @@
+body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.container{
+    flex: 1;
+}
+/*Navbar*/
+.navbar {
+    height: 5rem;
+}
+.fa-compass{
+    color: #fe424d; /*  Similiar to arbn website*/
+    font-size: 2rem;
+
+}
+.nav-link{
+    color: #222222 !important; /*darker the navbar option* 
+    important is used to apply our css instead of bootstrap css*/
+}
+
+/*Footer*/
+.f-info-links a{
+    text-decoration: none;/*To remove the underline from privacy, terms*/
+    color: #222222;
+}
+.f-info-links a:hover {
+    text-decoration: underline;
+}
+.f-info{
+    text-align: center;
+    height: 8rem;
+    display: flex;/*To allign the content*/;
+    background-color: #ebebeb;
+    flex-wrap: wrap;/* As by using flex all content come in same line eg symbols 
+    and heading so to make it in different lines we used this*/
+    justify-content: center;/*if we not write this then the 2nd div not come in center*/
+    align-items: space-evenly;
+}
+.f-info-links,
+.f-info-socials,
+.f-info-brand{
+    width: 100%;/*After applying wrap it again come in same line so we used this*/
+    /*we do vertical allignment*/
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+} 
+.f-info-socials i{
+    /* we create this as if we write this in f-info-social then work not happen*/
+    font-size: 1.2rem;/*seting the size of icon*/
+    margin-right: 1rem;
+}
+
+/*Cards*/
+.listing-card{
+    border: none !important;
+    margin-bottom: 2rem;
+}
+.card-img-top{
+    /*To curved the card image from all sides*/
+    border-radius: 1rem !important;
+    width: 100% !important;/*occupy spac as size of card instead of left space*/
+    object-fit: cover !important;/*to remove custom styling of card and apply ours*/
+}
+
+.card-body{
+    padding: 0;/*For text align with image in vertical*/
+}
+
+.card-text p{
+    font-weight: 400 !important;
+}
+.listing-link{
+    text-decoration: none;
+}
+.card-img-overlay{
+    opacity: 0;
+}
+.card-img-overlay:hover{
+    opacity: 0.2;
+    background-color: white;
+}
+.add-btn{
+    background-color: #fe424d !important;
+}
+/*edit */
+.edit-btn{
+    background-color: #fe424d !important;
+}
+ /*Show route*/
+ .show-img{
+    height: 30vh;
+ }
+ .btns{
+    display: flex;
+    
+ }
+ .show-card{
+    padding-left: 0;
+    padding-right: 0;
+ }
