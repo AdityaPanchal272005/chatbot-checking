@@ -1,5 +1,5 @@
 const Listing = require("./models/listing");
-const review = require("./models/review");
+const Review = require("./models/review");
 const ExpressError = require("./utils/ExpressError.js");// for error handling 
 const {listingSchema, reviewSchema} = require("./schema.js");
 
@@ -55,7 +55,7 @@ module.exports.validateReview = (req, res, next) => {
 
   module.exports.isReviewAuthor = async(req, res, next) => {
     let {id, reviewId} = req.params;
-    const review = await Review.findById(id);
+    const review = await Review.findById(reviewId);
     if(!review.author._id.equals(res.locals.currUser._id)){
       req.flash("error", "You are not an author of the review!");
       return res.redirect(`/listings/${id}`);//return to index page

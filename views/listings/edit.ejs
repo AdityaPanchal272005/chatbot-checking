@@ -1,64 +1,79 @@
 <% layout("/layouts/boilerplate") %>
 <div class="row">
-    <div class="col-8 offset-2">
-        
-  
+  <div class="col-8 offset-2">
     <h3>Edit your Listing</h3>
     <form method="POST" action="/listings/<%= listing._id %>?_method=PUT"
-        novalidate
-        class="needs-validation"
-        enctype="multipart/form-data">
-        
-        <div class="mb-3">
-            <label for="title" class="form-label">Title</label>
-            <input name="listing[title]" 
-            value="<%=listing.title%>" 
-            type="text" 
-            class="form-control"
-            required/>
-            <div class="valid-feedback">Title Looks Good!</div>
-        <br/> <br/>
+      novalidate
+      class="needs-validation"
+      enctype="multipart/form-data">
+      
+      <!-- title -->
+      <div class="mb-3">
+        <label for="title" class="form-label">Title</label>
+        <input name="listing[title]" value="<%=listing.title%>" type="text" class="form-control" required/>
+        <div class="valid-feedback">Title Looks Good!</div>
+        <br/><br/>
+      </div>
+
+      <!-- description -->
+      <div class="mb-3">
+        <label for="description" class="form-label">Description</label>
+        <textarea name="listing[description]" class="form-control" required><%=listing.description%></textarea>
+        <div class="invalid-feedback">Please enter the short description</div>
+        <br/><br/>
+      </div>
+
+      <!-- image -->
+      <div class="mb-3">
+        <label for="image" class="form-label">Upload new Image</label>
+        <input name="listing[image]" type="file" class="form-control"/>
+        <br/><br/>
+      </div>
+
+      <!-- price and country -->
+      <div class="row">
+        <div class="mb-3 col-4">
+          <label for="price" class="form-label">Price</label>
+          <input name="listing[price]" value="<%=listing.price%>" type="number" class="form-control" required/>
+          <div class="invalid-feedback">Please enter the price</div>
+          <br/><br/>
         </div>
-        
-        <div class="mb-3">
-            <label for="description" class="form-label">description</label>
-            <textarea name="listing[description]" <%=listing.description%> type="text" class="form-control" required> </textarea>
-            <div class="invalid-feedback">please enter the short description</div>
-            <br/><br/>   
+        <div class="mb-3 col-8">
+          <label for="country" class="form-label">Country</label>
+          <input name="listing[country]" value="<%=listing.country%>" type="text" class="form-control" required/>
+          <div class="invalid-feedback">Please enter the country</div>
+          <br/><br/>
         </div>
-        
-        <div class="mb-3">
-            <label for="image" class="form-label"> Upload new Image </label>
-            <input name="listing[image]" 
-             type="file"
-             class="form-control"/>
-            <br/><br/>  
-        </div>
-        <div class="row">
-            <div class="mb-3 col-4">
-                <label for="price" class="form-label">Price</label>
-                <input name="listing[price]" value="<%=listing.price%>" type="number" class="form-control" required/>
-                <div class="invalid-feedback">Please enter the price</div>
-                <br/><br/>
+      </div>
+
+      <!-- location -->
+      <div class="mb-3">
+        <label for="location" class="form-label">Location</label>
+        <input name="listing[location]" value="<%=listing.location%>" type="text" class="form-control" required/>
+        <div class="invalid-feedback">Please enter the location</div>
+        <br/><br/>
+      </div>
+
+      <!-- category checkboxes -->
+      <div class="mb-3">
+        <label for="category" class="form-label">Category</label>
+        <div class="form-check">
+          <% const categories = ['Trending', 'Rooms', 'Iconic Cities', 'Mountains', 'Amazing Pools', 'Camping', 'Farms', 'Arctic', 'Sports', 'Gym', 'Worship']; %>
+          <% categories.forEach(cat => { %>
+            <div>
+              <input class="form-check-input" type="checkbox" name="listing[category][]" value="<%= cat %>" id="<%= cat %>"
+                <%= listing.category.includes(cat) ? 'checked' : '' %>>
+              <label class="form-check-label" for="<%= cat %>"><%= cat %></label>
             </div>
-            
-            <div class="mb-3 col-8">
-                <label for="country" class="form-label">country</label>
-                <input name="listing[country]" value="<%=listing.country%>" type="text" class="form-control" required/>
-                <div class="invalid-feedback">Please enter the country</div>
-                <br/><br/>
-            </div>
+          <% }); %>
         </div>
-        
-        
-        <div class="mb-3">
-            <label for="location" class="form-label">Location</label>
-            <input name="listing[location]" value="<%=listing.location%>" type="text" class="form-control" required/>
-            <div class="invalid-feedback">Please enter the price</div>
-            <br/><br/>
-        </div>
-        
-        <button class="btn btn-dark edit-btn">Edit</button>
-    
-    </div>
+        <div class="invalid-feedback">Please select at least one category</div>
+        <br/><br/>
+      </div>
+
+      <!-- submit button -->
+      <button class="btn btn-dark edit-btn">Edit</button>
+
+    </form>
+  </div>
 </div>

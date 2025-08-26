@@ -58,6 +58,26 @@
                     <input name="listing[location]" placeholder="enter location" type="text" class="form-control" required />
                     <div class="invalid-feedback">Please enter the location</div>
                     <br/><br/>
+                    
+                <div class="mb-3">
+                    <label for="category" class="form-label">Category</label>
+                    <select name="listing[category][]" class="form-select" multiple required>
+                        <option value="">Select Category</option>
+                        <option value="Trending">Trending</option>
+                        <option value="Rooms">Rooms</option>
+                        <option value="Iconic Cities">Iconic Cities</option>
+                        <option value="Mountains">Mountains</option>
+                        <option value="Amazing Pools">Amazing Pools</option>
+                        <option value="Camping">Camping</option>
+                        <option value="Farms">Farms</option>
+                        <option value="Arctic">Arctic</option>
+                        <option value="Sports">Sports</option>
+                        <option value="Gym">Gym</option>
+                        <option value="Worship">Worship</option>
+                    </select>
+                    <div class="invalid-feedback">Please select a category</div>
+                </div>
+
                 
                 </div>       
                 <button class="btn btn-dark add-btn">Add</button>

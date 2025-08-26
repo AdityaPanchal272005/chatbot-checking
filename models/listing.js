@@ -26,6 +26,10 @@ const listingSchema = new Schema({
         type: Schema.Types.ObjectId,
         ref: "User",
     },
+     category: [{
+    type: String,
+    enum: ['Trending', 'Rooms', 'Iconic Cities', 'Mountains', 'Amazing Pools', 'Camping', 'Farms', 'Arctic', 'Sports', 'Gym', 'Worship'], // ensure consistent categories
+  }],
 });
 
 listingSchema.post("findOneAndDelete", async(listing) => {
