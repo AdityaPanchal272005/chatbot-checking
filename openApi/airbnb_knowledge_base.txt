@@ -1,0 +1,30 @@
+Available property listings:
+1. Cozy Beachfront Cottage – Malibu, United States – Price: 1500
+2. Modern Loft in Downtown – New York City, United States – Price: 1200
+3. Mountain Retreat – Aspen, United States – Price: 1000
+4. Historic Villa in Tuscany – Florence, Italy – Price: 2500
+5. Secluded Treehouse Getaway – Portland, United States – Price: 800
+6. Beachfront Paradise – Cancun, Mexico – Price: 2000
+7. Rustic Cabin by the Lake – Lake Tahoe, United States – Price: 900
+8. Luxury Penthouse with City Views – Los Angeles, United States – Price: 3500
+9. Ski-In/Ski-Out Chalet – Verbier, Switzerland – Price: 3000
+10. Safari Lodge in the Serengeti – Serengeti National Park, Tanzania – Price: 4000
+11. Historic Canal House – Amsterdam, Netherlands – Price: 1800
+12. Private Island Retreat – Fiji, Fiji – Price: 10000
+13. Charming Cottage in the Cotswolds – Cotswolds, United Kingdom – Price: 1200
+14. Historic Brownstone in Boston – Boston, United States – Price: 2200
+15. Beachfront Bungalow in Bali – Bali, Indonesia – Price: 1800
+16. Mountain View Cabin in Banff – Banff, Canada – Price: 1500
+17. Art Deco Apartment in Miami – Miami, United States – Price: 1600
+18. Tropical Villa in Phuket – Phuket, Thailand – Price: 3000
+19. Historic Castle in Scotland – Scottish Highlands, United Kingdom – Price: 4000
+20. Desert Oasis in Dubai – Dubai, United Arab Emirates – Price: 5000
+21. Rustic Log Cabin in Montana – Montana, United States – Price: 1100
+22. Beachfront Villa in Greece – Mykonos, Greece – Price: 2500
+23. Eco-Friendly Treehouse Retreat – Costa Rica, Costa Rica – Price: 750
+24. Historic Cottage in Charleston – Charleston, United States – Price: 1600
+25. Modern Apartment in Tokyo – Tokyo, Japan – Price: 2000
+26. Lakefront Cabin in New Hampshire – New Hampshire, United States – Price: 1200
+27. Luxury Villa in the Maldives – Maldives, Maldives – Price: 6000
+28. Ski Chalet in Aspen – Aspen, United States – Price: 4000
+29. Secluded Beach House in Costa Rica – Costa Rica, Costa Rica – Price: 1800
